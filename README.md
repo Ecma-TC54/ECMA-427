@@ -18,7 +18,7 @@ Contributions to this specification are managed by TC54. If you are part of the 
 For general inquiries or feedback, you may contact Ecma International or TC54 through the official Ecma channels.
 
 ## Editions of this Standard
-ECMA-427 2nd Edition is the current PURL standard - the PDF and online versions of ECMA-427 1st Edition are available from: https://tc54.org/purl/.
+ECMA-427 2nd Edition is the current PURL standard - the PDF and online versions of ECMA-427 are available from: https://tc54.org/purl/.
 
 ## License
 
